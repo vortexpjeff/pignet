@@ -1,0 +1,12 @@
+{
+  "active_release": "pignet-research-0.3.0-perch2",
+  "birdnet_relationship": "separate_not_feature_source",
+  "canonical_hugging_face_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+  "canonical_repository": "https://github.com/vortexpjeff/pignet",
+  "feature_backbone": "Google Perch 2",
+  "feature_dimension": 1536,
+  "field_runtime_relationship": "research_candidate_not_deployed",
+  "historical_releases": [],
+  "model_family": "PigNet",
+  "schema_version": 1
+}

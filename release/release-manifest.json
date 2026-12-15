@@ -1,0 +1,51 @@
+{
+  "bundle_files": {
+    "model_json_sha256": "9f8082f030a2c97d5c9da5c74f92a0c698498ceedc285e65d0a64f437edb5f81",
+    "nested_inventory_sha256": "248205acb15704a9f5822a4cd3f0eee7e404a338ba53db653a9405828b8ff349",
+    "weights_npz_sha256": "f0dec933eb972cc553d428d6c84243e1188eb01d6f74e15fd920404cb7d36ecf"
+  },
+  "created_at": "2026-12-15T23:30:00+00:00",
+  "custody": {
+    "coordinates_included": false,
+    "exact_deployed_bundle_public": false,
+    "note": "Research candidate, not a deployed field bundle.",
+    "private_paths_included": false,
+    "source_audio_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false
+  },
+  "hub_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+  "model": {
+    "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+    "class_name": "pig_vocalization_present",
+    "deployed_threshold": null,
+    "deployment_status": "research candidate; not deployed",
+    "feature_dimension": 1536,
+    "logical_dataset_hash": "f9c33da58900ca42be53e03ec4c4becfda2bf75848485a688bd1abd5786bd2b5",
+    "research_threshold": 0.37692097058561097,
+    "runtime_slug": "pignet-v3-research-candidate",
+    "source_artifact_sha256": "b3a146dfac2b96ee3fc50e3986f9b0de11bfb347ee1a8442877507a3028910ea",
+    "training_manifest_jsonl_sha256": "afa8a478a816f778715623e63e971fcb3b8a94ad21d27b84f0334312e8d2f8a2"
+  },
+  "release_id": "pignet-research-0.3.0-perch2",
+  "release_kind": "public_noncommercial_research_candidate",
+  "rights": {
+    "exact_training_manifest_public": false,
+    "license": "CC BY-NC-SA 4.0",
+    "perch_weights_included": false,
+    "public_audio_redistributed": false,
+    "rights_lane_counts": {
+      "core_releasable": 5516,
+      "external_bootstrap_only": 4375,
+      "private_local_diagnostic": 1000,
+      "private_local_training": 163,
+      "public_cc_by_auxiliary": 874,
+      "research_noncommercial": 1434
+    }
+  },
+  "schema_version": 1,
+  "source_repository": "https://github.com/vortexpjeff/pignet",
+  "source_tag": "pignet-research-0.3.0-perch2",
+  "training_code_repository": "https://github.com/vortexpjeff/insectnet"
+}

@@ -1,0 +1,8 @@
+{
+  "hub_commit": "4c0280e9e2756282edfccc4f9e9cf76244da31fa",
+  "hub_readme_sha256": "176b3cdd884b5e74b11aaea99631d9ad3c276ed22b39b6d51c8c319022500081",
+  "hub_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+  "schema_version": 1,
+  "verification": "authenticated full-byte download and SHA256SUMS verification; privacy-scrubbed attribution read-back checked",
+  "verified_bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf"
+}

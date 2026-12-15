@@ -1,0 +1,267 @@
+{
+  "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+  "class_name": "pig_vocalization_present",
+  "feature_contract": {
+    "bundle_schema_version": 1,
+    "class_name": "pig_vocalization_present",
+    "event_threshold": 0.37692097058561097,
+    "feature_dimension": 1536,
+    "feature_dtype": "float64",
+    "model_slug": "pignet-v3-research-candidate",
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "preprocess_recipe_id": "ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1",
+    "runtime_event_config": {
+      "merge_gap_samples": 0,
+      "sample_rate": 32000
+    },
+    "score_semantics": "uncalibrated_case_control_ranking_score",
+    "source_artifact_sha256": "b3a146dfac2b96ee3fc50e3986f9b0de11bfb347ee1a8442877507a3028910ea",
+    "training_manifest_hash": "f9c33da58900ca42be53e03ec4c4becfda2bf75848485a688bd1abd5786bd2b5",
+    "versions": {
+      "numpy": "2.4.6",
+      "python": "3.11.15",
+      "scikit_learn": "1.8.0"
+    }
+  },
+  "local_dates": 76,
+  "local_negative_rows": 1088,
+  "local_positive_rows": 75,
+  "local_training_rows": 1163,
+  "logical_dataset_hash": "f9c33da58900ca42be53e03ec4c4becfda2bf75848485a688bd1abd5786bd2b5",
+  "logical_hash_contract": "pignet-v3-training-identity-v1: sha256(canonical JSON list of window_id, source_family, group_id, labels, partition, sample_weight at 17 significant digits)",
+  "model_family": "PigNet",
+  "negative": 8193,
+  "positive": 5169,
+  "release_id": "pignet-research-0.3.0-perch2",
+  "research_thresholds": {
+    "pig_vocalization_present": 0.37692097058561097
+  },
+  "rights": {
+    "core_releasable": 5516,
+    "external_bootstrap_only": 4375,
+    "private_local_diagnostic": 1000,
+    "private_local_training": 163,
+    "public_cc_by_auxiliary": 874,
+    "research_noncommercial": 1434
+  },
+  "runtime_slug": "pignet-v3-research-candidate",
+  "samples": 13362,
+  "schema_version": 1,
+  "source_artifact_public": false,
+  "source_summary": [
+    {
+      "dataset": "esc50",
+      "explicit_or_declared_negative": 1409,
+      "groups": 1092,
+      "label_authorities": {
+        "dataset_category_label": 1434
+      },
+      "positive": 25,
+      "rights_lanes": {
+        "research_noncommercial": 1434
+      },
+      "rows": 1434,
+      "unknown": 0
+    },
+    {
+      "dataset": "fsd50k",
+      "explicit_or_declared_negative": 0,
+      "groups": 2,
+      "label_authorities": {
+        "human_collection_oink_label+source_title_explicit_vocal_form": 18,
+        "source_title_explicit_vocal_form": 1
+      },
+      "positive": 19,
+      "rights_lanes": {
+        "core_releasable": 19
+      },
+      "rows": 19,
+      "unknown": 0
+    },
+    {
+      "dataset": "inat-cat",
+      "explicit_or_declared_negative": 18,
+      "groups": 18,
+      "label_authorities": {
+        "source_taxon_negative_for_insect_targets": 18
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 18
+      },
+      "rows": 18,
+      "unknown": 0
+    },
+    {
+      "dataset": "inat-chicken",
+      "explicit_or_declared_negative": 29,
+      "groups": 20,
+      "label_authorities": {
+        "source_taxon_weak_label": 29
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 29
+      },
+      "rows": 29,
+      "unknown": 0
+    },
+    {
+      "dataset": "insectset459",
+      "explicit_or_declared_negative": 1441,
+      "groups": 235,
+      "label_authorities": {
+        "source_weak_label": 1441
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 1441
+      },
+      "rows": 1441,
+      "unknown": 0
+    },
+    {
+      "dataset": "laying-hen",
+      "explicit_or_declared_negative": 96,
+      "groups": 4,
+      "label_authorities": {
+        "weak_recording_context_chicken_present": 96
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 96
+      },
+      "rows": 96,
+      "unknown": 0
+    },
+    {
+      "dataset": "local-pig-v3",
+      "explicit_or_declared_negative": 88,
+      "groups": 108,
+      "label_authorities": {
+        "jeffrey_human_confirmed_legacy_positive": 35,
+        "jeffrey_human_seed_review_batch_v1": 128
+      },
+      "positive": 75,
+      "rights_lanes": {
+        "private_local_training": 163
+      },
+      "rows": 163,
+      "unknown": 0
+    },
+    {
+      "dataset": "local-reviewed-negative",
+      "explicit_or_declared_negative": 1000,
+      "groups": 1000,
+      "label_authorities": {
+        "human_confirmed_reviewed_archive_pig_absent": 1000
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "private_local_diagnostic": 1000
+      },
+      "rows": 1000,
+      "unknown": 0
+    },
+    {
+      "dataset": "oxfordshire",
+      "explicit_or_declared_negative": 1656,
+      "groups": 76,
+      "label_authorities": {
+        "expert_temporal_annotation_overlap": 1656
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 1656
+      },
+      "rows": 1656,
+      "unknown": 0
+    },
+    {
+      "dataset": "poultry-health",
+      "explicit_or_declared_negative": 79,
+      "groups": 30,
+      "label_authorities": {
+        "candidate_negative_not_reviewed_absence": 25,
+        "dataset_chicken_bearing_class": 54
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 79
+      },
+      "rows": 79,
+      "unknown": 0
+    },
+    {
+      "dataset": "ross308",
+      "explicit_or_declared_negative": 150,
+      "groups": 8,
+      "label_authorities": {
+        "manual_temporal_annotation": 150
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 150
+      },
+      "rows": 150,
+      "unknown": 0
+    },
+    {
+      "dataset": "smartears",
+      "explicit_or_declared_negative": 2028,
+      "groups": 52,
+      "label_authorities": {
+        "dataset_chicken_bearing_class": 1381,
+        "dataset_explicit_no_chicken_sound": 647
+      },
+      "positive": 0,
+      "rights_lanes": {
+        "core_releasable": 2028
+      },
+      "rows": 2028,
+      "unknown": 0
+    },
+    {
+      "dataset": "soundwel",
+      "explicit_or_declared_negative": 0,
+      "groups": 3,
+      "label_authorities": {
+        "soundwel_extracted_pig_call": 4375
+      },
+      "positive": 4375,
+      "rights_lanes": {
+        "external_bootstrap_only": 4375
+      },
+      "rows": 4375,
+      "unknown": 0
+    },
+    {
+      "dataset": "zenodo",
+      "explicit_or_declared_negative": 199,
+      "groups": 161,
+      "label_authorities": {
+        "not_recorded": 874
+      },
+      "positive": 675,
+      "rights_lanes": {
+        "public_cc_by_auxiliary": 874
+      },
+      "rows": 874,
+      "unknown": 0
+    }
+  ],
+  "split_audit": {
+    "duplicate_window_ids": 0,
+    "groups_crossing_partitions": 0,
+    "missing_required_fields": 0,
+    "note": "Training manifest contains only fitting rows; public validation/test partitions are reported in the challenge summary and were not fitted."
+  },
+  "threshold_contract": "validation F1-max operating point; not calibrated, not a field threshold, not selected on the local locked test",
+  "training_manifest_jsonl_sha256": "afa8a478a816f778715623e63e971fcb3b8a94ad21d27b84f0334312e8d2f8a2",
+  "training_source_state": {
+    "dirty": true,
+    "git_commit": "de8a36b",
+    "limitation": "Exact training/data artifacts and manifests survive, but the current working tree contains uncommitted PigNet training/evaluation scripts; the named commit alone does not reconstruct the historical trainer source state."
+  },
+  "weighting_contract": "class_x_source_family_x_group_balanced_v1"
+}

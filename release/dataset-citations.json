@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "release_id": "pignet-research-0.3.0-perch2",
+  "note": "Dataset-level citation ledger for PigNet V3. Roles describe use in this release; public source labels are not promoted to local field pig-absence review.",
+  "sources": [
+    {
+      "id": "soundwel",
+      "name": "Soundwel Database",
+      "role": "Public pig-call positive training lane; recording-team-disjoint validation/test held out.",
+      "citation": "Briefer, E. F., Sypherd, C. C. R., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Guérin, C., Deiss, V., Monestier, C., Rasmussen, J. H., Špinka, M., Düpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). The Soundwel Database: a labeled pig vocalization repository (Version 1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8252482",
+      "associated_publication": "Briefer, E. F., Sypherd, C. C. R., Linhart, P., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Guérin, C., Deiss, V., Monestier, C., Rasmussen, J. H., Špinka, M., Düpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). Classification of pig calls produced from birth to slaughter according to their emotional valence and context of production. Scientific Reports. https://doi.org/10.1038/s41598-022-07174-8",
+      "doi": "10.5281/zenodo.8252482",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.8252482",
+      "rights_lane": "external_bootstrap_only",
+      "rows_in_v3_training": 4375
+    },
+    {
+      "id": "esc50",
+      "name": "ESC-50",
+      "role": "Environmental and animal-sound negatives plus 25 ESC-50 pig training clips; official folds and source-file groups preserved.",
+      "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390",
+      "doi": "10.1145/2733373.2806390",
+      "license": "CC BY-NC 3.0",
+      "url": "https://github.com/karolpiczak/ESC-50",
+      "rights_lane": "research_noncommercial",
+      "rows_in_v3_training": 1434
+    },
+    {
+      "id": "fsd50k",
+      "name": "FSD50K",
+      "role": "Public pig-clip positive training lane; only CC0/CC BY clip licenses admitted.",
+      "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829–852. https://doi.org/10.1109/TASLP.2021.3133208",
+      "dataset_doi": "10.5281/zenodo.4060432",
+      "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+      "url": "https://doi.org/10.5281/zenodo.4060432",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 19
+    },
+    {
+      "id": "zenodo-14636641",
+      "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+      "role": "Public pig/wild-boar positives and other-ungulate hard negatives; animal-group-held-out positives reserved as an external challenge.",
+      "citation": "Lefèvre, R. A., Sypherd, C. C.-R., & Mandel-Briefer, É. F. (2025). Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14636641",
+      "doi": "10.5281/zenodo.14636641",
+      "concept_doi": "10.5281/zenodo.10089548",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.14636641",
+      "rights_lane": "public_cc_by_auxiliary",
+      "rows_in_v3_training": 874,
+      "notes": "Source context and valence fields are provenance only; no emotion, valence, welfare, or behavior target is trained."
+    },
+    {
+      "id": "smartears",
+      "name": "SmartEars poultry respiratory dataset",
+      "role": "Chicken-bearing and no-chicken farm-audio negatives.",
+      "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+      "doi": "10.17632/dy6gtvt4mk.2",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 2028
+    },
+    {
+      "id": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+      "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+      "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+      "doi": "10.34810/DATA3437",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.34810/DATA3437",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 150
+    },
+    {
+      "id": "poultry-health",
+      "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+      "role": "Poultry/ambient audio negatives. Includes 25 Noise windows recorded as candidate negatives, not human-reviewed for pig absence.",
+      "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+      "doi": "10.17632/zp4nf2dxbh.1",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 79
+    },
+    {
+      "id": "laying-hen",
+      "name": "Vocalization Patterns in Laying Hens",
+      "role": "Laying-hen control audio negatives.",
+      "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+      "doi": "10.5281/zenodo.10433023",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.10433023",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 96,
+      "notes": "Experimental stress-context labels are provenance only and are not PigNet targets."
+    },
+    {
+      "id": "insectset459",
+      "name": "InsectSet459",
+      "role": "Insect/background audio negatives.",
+      "citation": "Faiß, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+      "doi": "10.5281/zenodo.18554693",
+      "license": "CC BY 4.0; source items CC0–CC BY",
+      "url": "https://doi.org/10.5281/zenodo.18554693",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 1441
+    },
+    {
+      "id": "oxfordshire-pam",
+      "name": "Orthoptera Passive Acoustic Monitoring Dataset",
+      "role": "Field-soundscape audio negatives; locked test sites retained as an external negative challenge.",
+      "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+      "doi": "10.5281/zenodo.20625750",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.20625750",
+      "rights_lane": "core_releasable",
+      "rows_in_v3_training": 1656
+    },
+    {
+      "id": "inaturalist-2026",
+      "name": "iNaturalist observation sound media",
+      "role": "Domestic chicken and domestic cat negatives; domestic dog external negative challenge; Sus scrofa external weak-positive probe.",
+      "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API (https://api.inaturalist.org/v1/observations), snapshots 2026-07-15 for domestic chicken, domestic cat, and domestic dog, and 2026-08-03 for Sus scrofa. Per-sound-object licenses: CC0 or CC BY only.",
+      "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+      "url": "https://www.inaturalist.org",
+      "rights_lane": "core_releasable / open_external_challenge",
+      "rows_in_v3_training": 47,
+      "notes": "Taxon observation is not audited vocalization truth; the Sus scrofa probe is reported as a weak diagnostic, not recall."
+    },
+    {
+      "id": "pine-hollow-local",
+      "name": "Private local acoustic archive",
+      "role": "Local development positives and human-confirmed reviewed local negatives; local leave-one-date-out evaluation.",
+      "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+      "license": "Private local research material; no redistribution",
+      "url": null,
+      "rights_lane": "private_local_training / private_local_diagnostic",
+      "rows_in_v3_training": 1163,
+      "notes": "The 1,000 added local negatives are human-confirmed pig-absent archive clips. No coordinates, source paths, or private observation locations are published."
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "role": "External dependency; weights are not included in this release.",
+      "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+      "license": "Not redistributed; see upstream Google Research model terms",
+      "url": "https://arxiv.org/abs/2508.04665",
+      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+  "bundle_shas": {
+    "model_json_sha256": "9f8082f030a2c97d5c9da5c74f92a0c698498ceedc285e65d0a64f437edb5f81",
+    "nested_inventory_sha256": "248205acb15704a9f5822a4cd3f0eee7e404a338ba53db653a9405828b8ff349",
+    "weights_npz_sha256": "f0dec933eb972cc553d428d6c84243e1188eb01d6f74e15fd920404cb7d36ecf"
+  },
+  "deployed_threshold": null,
+  "deployment_status": "research candidate; not deployed",
+  "external_lanes": {
+    "inat_dog": {
+      "false_positive_rate_at_research_threshold": 0.19230769230769232,
+      "interpretation": "Negative challenge; threshold applied without tuning on this lane.",
+      "median_score": 0.2702063047591658,
+      "negative_labels": 26,
+      "positive_labels": 0,
+      "samples": 26,
+      "unknown_labels": 0
+    },
+    "inat_sus_scrofa_weak": {
+      "interpretation": "Taxon observations, not audited vocalization truth; this is not recall and not a benchmark label set.",
+      "median_score": 0.44876676754721323,
+      "negative_labels": 0,
+      "positive_labels": 0,
+      "proportion_at_research_threshold": 0.7321428571428571,
+      "samples": 56,
+      "unknown_labels": 56
+    },
+    "oxfordshire_locked": {
+      "false_positive_rate_at_research_threshold": 0.00338409475465313,
+      "interpretation": "Negative challenge; threshold applied without tuning on this lane.",
+      "median_score": 0.197269734548191,
+      "negative_labels": 591,
+      "positive_labels": 0,
+      "samples": 591,
+      "unknown_labels": 0
+    },
+    "zenodo_heldout": {
+      "interpretation": "Held-out animal groups; this block contains only positive calls and therefore cannot estimate specificity.",
+      "median_score": 0.602470766052166,
+      "negative_labels": 0,
+      "positive_labels": 140,
+      "positive_recall_at_research_threshold": 0.9785714285714285,
+      "samples": 140,
+      "unknown_labels": 0
+    }
+  },
+  "local_leave_one_date_out": {
+    "at_threshold": {
+      "confusion": {
+        "fn": 13,
+        "fp": 29,
+        "tn": 59,
+        "tp": 62
+      },
+      "f1": 0.7469879518072289,
+      "precision": 0.6813186813186813,
+      "recall": 0.8266666666666667,
+      "specificity": 0.6704545454545454,
+      "threshold": 0.37692097058561097
+    },
+    "dates": 20,
+    "note": "Local development windows only; each held-out date also removes that date's reviewed local negatives from training. The old v3 local locked test was not used.",
+    "ranking": {
+      "average_precision": 0.8767774311756865,
+      "n": 163,
+      "negatives": 88,
+      "positives": 75,
+      "roc_auc": 0.863030303030303
+    }
+  },
+  "public_test": {
+    "at_threshold": {
+      "confusion": {
+        "fn": 52,
+        "fp": 332,
+        "tn": 768,
+        "tp": 1305
+      },
+      "f1": 0.8717434869739479,
+      "precision": 0.7971899816737935,
+      "recall": 0.9616801768607222,
+      "specificity": 0.6981818181818182,
+      "threshold": 0.37692097058561097
+    },
+    "note": "Held-out partitions from the public source datasets; partly same-corpus (e.g. SoundWel recording-team and ESC-50 official-fold held-outs). Not a field estimate.",
+    "ranking": {
+      "average_precision": 0.9391249507518449,
+      "n": 2457,
+      "negatives": 1100,
+      "positives": 1357,
+      "roc_auc": 0.9350974743752932
+    }
+  },
+  "public_validation": {
+    "at_threshold": {
+      "confusion": {
+        "fn": 54,
+        "fp": 276,
+        "tn": 990,
+        "tp": 1116
+      },
+      "f1": 0.8711943793911007,
+      "precision": 0.8017241379310345,
+      "recall": 0.9538461538461539,
+      "specificity": 0.7819905213270142,
+      "threshold": 0.37692097058561097
+    },
+    "ranking": {
+      "average_precision": 0.8980574734078027,
+      "n": 2436,
+      "negatives": 1266,
+      "positives": 1170,
+      "roc_auc": 0.9284063137143707
+    }
+  },
+  "release_id": "pignet-research-0.3.0-perch2",
+  "research_threshold": 0.37692097058561097,
+  "schema_version": 1,
+  "source_artifact_sha256": "b3a146dfac2b96ee3fc50e3986f9b0de11bfb347ee1a8442877507a3028910ea",
+  "source_to_bundle_array_parity": {
+    "coef_max_abs": 0.0,
+    "intercept_max_abs": 0.0,
+    "scaler_mean_max_abs": 0.0,
+    "scaler_scale_max_abs": 0.0,
+    "score_max_abs": 5.551115123125783e-16
+  },
+  "threshold_selection": "Validation F1-max on public validation; the local locked test was not used."
+}
