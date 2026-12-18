@@ -211,3 +211,11 @@ The Vortex Project (2026). *PigNet V3 Research (0.3.0) — Perch 2: a broad-doma
 - Public model mirror: https://huggingface.co/TheVortexProject/pignet-research-0.3.0-perch2
 
 The raw field archive, review ledger, sensor configuration, and exact local manifests are intentionally not published.
+
+## Continuous field activation telemetry (aggregate)
+
+Snapshot generated `2026-12-16T04:48:44.870214+00:00`; machine-readable excerpt: `release/continuous-activation-report.json`; cross-model report: https://huggingface.co/datasets/TheVortexProject/bioacoustics-public-benchmark
+- **private_field_probe_0_3_1_perch2** — field ledger: 8.45 h observed, 8.047 threshold-crossing windows/h (threshold 0.6), 5.207 merged events/h; 1-in-240 random controls: 6 controls/0.025 h, 0 crossing windows (0.0 /h); decision-form absent candidates: 0.0 h, None crossing items/h (archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR).
+- **published_research_bundle** — field ledger: 0.108 h observed, 46.154 threshold-crossing windows/h (threshold 0.37692097058561097), 46.154 merged events/h; 1-in-240 random controls: 1 controls/0.0042 h, 0 crossing windows (0.0 /h); decision-form absent candidates: 0.0014 h, 720.0 crossing items/h (archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR).
+
+Field-ledger activation load is unlabelled operational workload, not a false-positive rate. Random controls are an unbiased 1-in-240 activation sample, not confirmed false positives. Decision-form absent candidates are a candidate-enriched convenience sample; non-target/pre-filled absences may not be independently adjudicated, and this is not continuous-soundscape FPR. Scores are uncalibrated ranking evidence, not probabilities or occurrence claims.
