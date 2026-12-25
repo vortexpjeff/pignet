@@ -163,7 +163,8 @@
       "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
       "license": "Not redistributed; see upstream Google Research model terms",
       "url": "https://arxiv.org/abs/2508.04665",
-      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+      "rights_lane": "external_dependency_not_redistributed"
     }
   ]
 }
