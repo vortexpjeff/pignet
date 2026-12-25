@@ -1,6 +1,6 @@
 {
-  "hub_commit": "c4cf6f89698d8ff7fd6ee756d58a0fc913b045c8",
-  "hub_readme_sha256": "b382a8034384475a81459210aac797a3017dd5478d07b852ba0882db4799b241",
+  "hub_commit": "54adb6cf307802adcf0db80549839c080ce4f6b2",
+  "hub_readme_sha256": "04f2f428ee7f2e0e710245b4980181c04f30304dae59b34afbcfa7c660ae555b",
   "hub_repository": "TheVortexProject/pignet-research-0.4.0-perch2",
   "schema_version": 1,
   "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync",

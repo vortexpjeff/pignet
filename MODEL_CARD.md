@@ -6,7 +6,9 @@ tags:
   - bioacoustics
   - perch
   - pigs
-  - livestock
+  - sanctuary
+  - homestead
+  - companion-animals
   - edge-ai
   - research
   - non-commercial
@@ -15,6 +17,8 @@ tags:
 # PigNet V4 Research (0.4.0) — Perch 2
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640307.svg)](https://doi.org/10.5281/zenodo.25640307)
+
+The Vortex Project builds non-invasive, edge-first bioacoustic monitoring tools for animal sanctuaries, shelters, homesteads, and companion-pet environments — not industrial or factory-farm setups. All models run locally on Raspberry Pi 4 hardware as human-in-the-loop review aids over frozen Google Perch 2.0 embeddings.
 
 A provenance-locked binary `pig_vocalization_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings. This is the **active review-routing field probe** since 2026-12-25, replacing PigNet V3 at the listener. It is not a calibrated probability model.
 
