@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "release_id": "pignet-research-0.4.0-perch2",
+  "status": "benchmark evidence; not a calibrated field accuracy estimate",
+  "local_oof": {
+    "n": 3208,
+    "positive": 774,
+    "negative": 2434,
+    "folds": 5,
+    "grouping": "capture_date",
+    "average_precision": 0.9798440327569762,
+    "roc_auc": 0.9926477613651564,
+    "thresholds": {
+      "0.6": {
+        "precision": 0.9206939281288724,
+        "recall": 0.9599483204134367,
+        "f1": 0.9399114484503479,
+        "fp": 64,
+        "tn": 2370,
+        "tp": 743,
+        "fn": 31
+      },
+      "0.65": {
+        "precision": 0.9329113924050633,
+        "recall": 0.9521963824289406,
+        "f1": 0.9424552429667519,
+        "fp": 53,
+        "tn": 2381,
+        "tp": 737,
+        "fn": 37
+      },
+      "0.7": {
+        "precision": 0.9446589446589446,
+        "recall": 0.9483204134366925,
+        "f1": 0.9464861379754996,
+        "fp": 43,
+        "tn": 2391,
+        "tp": 734,
+        "fn": 40
+      },
+      "0.75": {
+        "precision": 0.9538866930171278,
+        "recall": 0.9354005167958657,
+        "f1": 0.9445531637312459,
+        "fp": 35,
+        "tn": 2399,
+        "tp": 724,
+        "fn": 50
+      },
+      "0.8": {
+        "precision": 0.9606512890094979,
+        "recall": 0.9147286821705426,
+        "f1": 0.9371277299801456,
+        "fp": 29,
+        "tn": 2405,
+        "tp": 708,
+        "fn": 66
+      },
+      "0.85": {
+        "precision": 0.9702549575070821,
+        "recall": 0.8850129198966409,
+        "f1": 0.9256756756756757,
+        "fp": 21,
+        "tn": 2413,
+        "tp": 685,
+        "fn": 89
+      }
+    },
+    "categories_at_0.8": {
+      "frog_present_fpr": 0.0,
+      "insect_present_fpr": 0.0,
+      "chicken_present_fpr": 0.008389261744966443,
+      "dog_present_fpr": 0.04405286343612335,
+      "pig_positive_recall": 0.9147286821705426,
+      "pig_plus_chicken_recall": 0.7272727272727273,
+      "pig_plus_dog_recall": 0.4642857142857143
+    }
+  },
+  "open_validation": {
+    "n": 2436,
+    "average_precision": 0.953763946223266,
+    "thresholds": {
+      "0.65": {
+        "precision": 0.9479166666666666,
+        "recall": 0.7,
+        "f1": 0.8053097345132743,
+        "fp": 45,
+        "tn": 1221,
+        "tp": 819,
+        "fn": 351
+      },
+      "0.75": {
+        "precision": 0.9666666666666667,
+        "recall": 0.5948717948717949,
+        "f1": 0.7365079365079366,
+        "fp": 24,
+        "tn": 1242,
+        "tp": 696,
+        "fn": 474
+      },
+      "0.8": {
+        "precision": 0.9666666666666667,
+        "recall": 0.5205128205128206,
+        "f1": 0.6766666666666666,
+        "fp": 21,
+        "tn": 1245,
+        "tp": 609,
+        "fn": 561
+      }
+    },
+    "categories_at_0.8": {
+      "chicken_positive_fpr": 0.002,
+      "insect_positive_fpr": 0.0,
+      "frog_positive_fpr": 0.0,
+      "other_negative_fpr": 0.099
+    }
+  },
+  "open_test": {
+    "n": 2457,
+    "average_precision": 0.9741182288392651,
+    "thresholds": {
+      "0.65": {
+        "precision": 0.9669724770642202,
+        "recall": 0.7767133382461312,
+        "f1": 0.8614630159378831,
+        "fp": 36,
+        "tn": 1064,
+        "tp": 1054,
+        "fn": 303
+      },
+      "0.75": {
+        "precision": 0.9772020725388602,
+        "recall": 0.6949152542372882,
+        "f1": 0.8122308354866494,
+        "fp": 22,
+        "tn": 1078,
+        "tp": 943,
+        "fn": 414
+      },
+      "0.8": {
+        "precision": 0.9842164599774521,
+        "recall": 0.6433308769344142,
+        "f1": 0.7780748663101604,
+        "fp": 14,
+        "tn": 1086,
+        "tp": 873,
+        "fn": 484
+      }
+    },
+    "categories_at_0.8": {
+      "chicken_positive_fpr": 0.002,
+      "insect_positive_fpr": 0.0,
+      "frog_positive_fpr": 0.0,
+      "dog_positive_fpr": 0.0,
+      "other_negative_fpr": 0.062
+    }
+  },
+  "prior_release_reference": {
+    "pignet_research_0.3.0_perch2": {
+      "local_oof_ap": 0.9117085121639054,
+      "open_test_ap": 0.9391249507518449,
+      "open_validation_ap": 0.8980574734078027
+    }
+  },
+  "notes": "Local OOF and open held-out metrics are aggregate diagnostics; full definitions are in the model card and benchmark dataset."
+}

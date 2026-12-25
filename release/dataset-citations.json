@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "release_id": "pignet-research-0.3.0-perch2",
-  "note": "Dataset-level citation ledger for PigNet V3. Roles describe use in this release; public source labels are not promoted to local field pig-absence review.",
+  "release_id": "pignet-research-0.4.0-perch2",
+  "note": "Dataset-level citation ledger for PigNet V4 (0.4.0). Roles describe use in this release; public source labels are not promoted to local field absence review.",
   "sources": [
     {
       "id": "soundwel",
@@ -13,7 +13,8 @@
       "license": "CC BY 4.0",
       "url": "https://doi.org/10.5281/zenodo.8252482",
       "rights_lane": "external_bootstrap_only",
-      "rows_in_v3_training": 4375
+      "rows_in_v3_training": 4375,
+      "rows_in_v4_training": 4375
     },
     {
       "id": "esc50",
@@ -24,7 +25,8 @@
       "license": "CC BY-NC 3.0",
       "url": "https://github.com/karolpiczak/ESC-50",
       "rights_lane": "research_noncommercial",
-      "rows_in_v3_training": 1434
+      "rows_in_v3_training": 1434,
+      "rows_in_v4_training": 1434
     },
     {
       "id": "fsd50k",
@@ -35,7 +37,8 @@
       "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
       "url": "https://doi.org/10.5281/zenodo.4060432",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 19
+      "rows_in_v3_training": 19,
+      "rows_in_v4_training": 19
     },
     {
       "id": "zenodo-14636641",
@@ -48,7 +51,8 @@
       "url": "https://doi.org/10.5281/zenodo.14636641",
       "rights_lane": "public_cc_by_auxiliary",
       "rows_in_v3_training": 874,
-      "notes": "Source context and valence fields are provenance only; no emotion, valence, welfare, or behavior target is trained."
+      "notes": "Source context and valence fields are provenance only; no emotion, valence, welfare, or behavior target is trained.",
+      "rows_in_v4_training": 874
     },
     {
       "id": "smartears",
@@ -59,7 +63,8 @@
       "license": "CC BY 4.0",
       "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 2028
+      "rows_in_v3_training": 2028,
+      "rows_in_v4_training": 2028
     },
     {
       "id": "ross308",
@@ -71,7 +76,8 @@
       "license": "CC BY 4.0",
       "url": "https://doi.org/10.34810/DATA3437",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 150
+      "rows_in_v3_training": 150,
+      "rows_in_v4_training": 150
     },
     {
       "id": "poultry-health",
@@ -82,7 +88,8 @@
       "license": "CC BY 4.0",
       "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 79
+      "rows_in_v3_training": 79,
+      "rows_in_v4_training": 79
     },
     {
       "id": "laying-hen",
@@ -94,7 +101,8 @@
       "url": "https://doi.org/10.5281/zenodo.10433023",
       "rights_lane": "core_releasable",
       "rows_in_v3_training": 96,
-      "notes": "Experimental stress-context labels are provenance only and are not PigNet targets."
+      "notes": "Experimental stress-context labels are provenance only and are not PigNet targets.",
+      "rows_in_v4_training": 96
     },
     {
       "id": "insectset459",
@@ -105,7 +113,8 @@
       "license": "CC BY 4.0; source items CC0–CC BY",
       "url": "https://doi.org/10.5281/zenodo.18554693",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 1441
+      "rows_in_v3_training": 1441,
+      "rows_in_v4_training": 1441
     },
     {
       "id": "oxfordshire-pam",
@@ -116,7 +125,8 @@
       "license": "CC BY 4.0",
       "url": "https://doi.org/10.5281/zenodo.20625750",
       "rights_lane": "core_releasable",
-      "rows_in_v3_training": 1656
+      "rows_in_v3_training": 1656,
+      "rows_in_v4_training": 1656
     },
     {
       "id": "inaturalist-2026",
@@ -127,18 +137,24 @@
       "url": "https://www.inaturalist.org",
       "rights_lane": "core_releasable / open_external_challenge",
       "rows_in_v3_training": 47,
-      "notes": "Taxon observation is not audited vocalization truth; the Sus scrofa probe is reported as a weak diagnostic, not recall."
+      "notes": "Taxon observation is not audited vocalization truth; the Sus scrofa probe is reported as a weak diagnostic, not recall.",
+      "rows_in_v4_training": 47
     },
     {
       "id": "pine-hollow-local",
       "name": "Private local acoustic archive",
-      "role": "Local development positives and human-confirmed reviewed local negatives; local leave-one-date-out evaluation.",
+      "role": "Local development positives and new reviewed local positives, dog hard negatives, and other local negatives; local date-grouped OOF evaluation; V3 local dev/negative lanes preserved.",
       "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
       "license": "Private local research material; no redistribution",
       "url": null,
       "rights_lane": "private_local_training / private_local_diagnostic",
       "rows_in_v3_training": 1163,
-      "notes": "The 1,000 added local negatives are human-confirmed pig-absent archive clips. No coordinates, source paths, or private observation locations are published."
+      "notes": "The 1,000 added local negatives are human-confirmed pig-absent archive clips. No coordinates, source paths, or private observation locations are published.",
+      "rows_in_v4_training": 4371,
+      "v4_new_local_rows": 3208,
+      "v4_local_positive_rows": 849,
+      "v4_local_negative_rows": 3522,
+      "note": "3,371 private_local_training rows (including 3,208 new local rows) + 1,000 private_local_diagnostic reviewed negatives; no audio or exact local manifests redistributed."
     },
     {
       "id": "perch2-backbone",

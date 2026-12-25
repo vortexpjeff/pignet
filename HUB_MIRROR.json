@@ -1,8 +1,9 @@
 {
-  "hub_commit": "4609bab7bc734d02c60827e3155c28e2ec46e5e6",
-  "hub_readme_sha256": "01a371ece18727e69e7ba9767178173a2af3b3ea32c0b16ee5e378932fa4d2fe",
-  "hub_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+  "hub_commit": "5631d13aa635704701e4f38f1788647559d398d4",
+  "hub_readme_sha256": "057deec7068131b0d55cf9d03ded82ad0a5c8421df624e763c0808240ada352b",
+  "hub_repository": "TheVortexProject/pignet-research-0.4.0-perch2",
   "schema_version": 1,
-  "verification": "authenticated full-byte mirror sync verified against the Hugging Face Hub after continuous-telemetry update",
-  "verified_bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf"
+  "verification": "authenticated full-byte mirror sync verified against the Hugging Face Hub after PigNet V4 0.4.0 publication",
+  "verified_bundle_id": "4cd1baba7425354e5e65d43a9707fa556354aa93eaa5ac59b75b6b701c15d517",
+  "previous_release": "pignet-research-0.3.0-perch2"
 }

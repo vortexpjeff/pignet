@@ -1,51 +1,50 @@
 {
-  "bundle_files": {
-    "model_json_sha256": "9f8082f030a2c97d5c9da5c74f92a0c698498ceedc285e65d0a64f437edb5f81",
-    "nested_inventory_sha256": "248205acb15704a9f5822a4cd3f0eee7e404a338ba53db653a9405828b8ff349",
-    "weights_npz_sha256": "f0dec933eb972cc553d428d6c84243e1188eb01d6f74e15fd920404cb7d36ecf"
-  },
-  "created_at": "2026-12-15T23:30:00+00:00",
+  "schema_version": 1,
+  "release_id": "pignet-research-0.4.0-perch2",
+  "release_kind": "public_noncommercial_active_field_probe",
+  "source_repository": "https://github.com/vortexpjeff/pignet",
+  "hub_repository": "TheVortexProject/pignet-research-0.4.0-perch2",
+  "created_at": "2026-12-25T06:22:00+00:00",
   "custody": {
     "coordinates_included": false,
-    "exact_deployed_bundle_public": false,
-    "note": "Research candidate, not a deployed field bundle.",
+    "exact_deployed_bundle_public": true,
+    "note": "Exact active field-probe bundle is published; private training audio and exact local manifests are not.",
     "private_paths_included": false,
     "source_audio_included": false,
     "source_joblib_public": false,
     "training_audio_included": false,
     "uploader_identities_included": false
   },
-  "hub_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
   "model": {
-    "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+    "bundle_id": "4cd1baba7425354e5e65d43a9707fa556354aa93eaa5ac59b75b6b701c15d517",
     "class_name": "pig_vocalization_present",
-    "deployed_threshold": null,
-    "deployment_status": "research candidate; not deployed",
+    "deployed_threshold": 0.8,
+    "deployment_status": "active review-routing field probe",
     "feature_dimension": 1536,
-    "logical_dataset_hash": "f9c33da58900ca42be53e03ec4c4becfda2bf75848485a688bd1abd5786bd2b5",
-    "research_threshold": 0.37692097058561097,
-    "runtime_slug": "pignet-v3-research-candidate",
-    "source_artifact_sha256": "b3a146dfac2b96ee3fc50e3986f9b0de11bfb347ee1a8442877507a3028910ea",
-    "training_manifest_jsonl_sha256": "afa8a478a816f778715623e63e971fcb3b8a94ad21d27b84f0334312e8d2f8a2"
+    "logical_dataset_hash": "7e4f2ca316490c270357ba852e8fc8de293a530787089b4af0eec13543a556f1",
+    "research_threshold": 0.8,
+    "runtime_slug": "pignet-v4-field-probe",
+    "source_artifact_sha256": "aad14b4751ad34d6955429b893c50ec09de05d1845e960f9c3bdce2ae269f63b",
+    "training_manifest_jsonl_sha256": "5ddbc4e5b761322711c67f030a4aca3033edeb26edb4ccbdd4beaf59fd9fb37b"
   },
-  "release_id": "pignet-research-0.3.0-perch2",
-  "release_kind": "public_noncommercial_research_candidate",
+  "bundle_files": {
+    "model_json_sha256": "1a37928033f1ef5365c91358766787a146e5c5a11f98eed2c66f8f45928ffb46",
+    "weights_npz_sha256": "fa41eeaa08ff732b46eb44f850f0c3382a49b75269c906376704bebb50ec6c7e",
+    "nested_inventory_sha256": "a787758a70aaf147903ce13bd399ccdd456c9077d5063bc5074c09380ce7d3d1"
+  },
   "rights": {
     "exact_training_manifest_public": false,
     "license": "CC BY-NC-SA 4.0",
     "perch_weights_included": false,
     "public_audio_redistributed": false,
     "rights_lane_counts": {
-      "core_releasable": 5516,
       "external_bootstrap_only": 4375,
-      "private_local_diagnostic": 1000,
-      "private_local_training": 163,
+      "research_noncommercial": 1434,
+      "core_releasable": 5516,
       "public_cc_by_auxiliary": 874,
-      "research_noncommercial": 1434
+      "private_local_training": 3371,
+      "private_local_diagnostic": 1000
     }
   },
-  "schema_version": 1,
-  "source_repository": "https://github.com/vortexpjeff/pignet",
-  "source_tag": "pignet-research-0.3.0-perch2",
   "training_code_repository": "https://github.com/vortexpjeff/insectnet"
 }
