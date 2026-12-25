@@ -14,6 +14,8 @@ tags:
 
 # PigNet V4 Research (0.4.0) — Perch 2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640307.svg)](https://doi.org/10.5281/zenodo.25640307)
+
 A provenance-locked binary `pig_vocalization_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings. This is the **active review-routing field probe** since 2026-12-25, replacing PigNet V3 at the listener. It is not a calibrated probability model.
 
 > **Status: active noncommercial review-routing field probe; not calibrated, not field-accuracy validated, and not an ecological occurrence claim.** Threshold crossings select audio for human review only. They are not evidence of pig presence, absence, abundance, welfare, health, emotion, behavior, or identity. The prior `pignet-research-0.3.0-perch2` release remains an immutable historical artifact.
@@ -184,6 +186,10 @@ No source audio is redistributed. No coordinates, private paths, uploader identi
 Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
 ## Suggested citation
+
+**Concept DOI:** [10.5281/zenodo.25640307](https://doi.org/10.5281/zenodo.25640307)  
+**Version DOI:** [10.5281/zenodo.25640308](https://doi.org/10.5281/zenodo.25640308)  
+**Zenodo record:** <https://zenodo.org/record/25640308>
 
 The Vortex Project (2026). *PigNet V4 Research (0.4.0) — Perch 2: active pig-vocalization review field probe* [Model]. Hugging Face. https://huggingface.co/TheVortexProject/pignet-research-0.4.0-perch2
 

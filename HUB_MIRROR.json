@@ -1,9 +1,13 @@
 {
-  "hub_commit": "7ae173140430368f3322e0395e11dafd77cc0fde",
-  "hub_readme_sha256": "057deec7068131b0d55cf9d03ded82ad0a5c8421df624e763c0808240ada352b",
+  "hub_commit": "c4cf6f89698d8ff7fd6ee756d58a0fc913b045c8",
+  "hub_readme_sha256": "b382a8034384475a81459210aac797a3017dd5478d07b852ba0882db4799b241",
   "hub_repository": "TheVortexProject/pignet-research-0.4.0-perch2",
   "schema_version": 1,
-  "verification": "mirrored after standardizing Perch 2.0 backbone rights_lane in the dataset citation ledger",
+  "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync",
   "verified_bundle_id": "4cd1baba7425354e5e65d43a9707fa556354aa93eaa5ac59b75b6b701c15d517",
-  "previous_release": "pignet-research-0.3.0-perch2"
+  "previous_release": "pignet-research-0.3.0-perch2",
+  "zenodo_concept_doi": "10.5281/zenodo.25640307",
+  "zenodo_version_doi": "10.5281/zenodo.25640308",
+  "zenodo_record_id": "25640308",
+  "zenodo_record_url": "https://zenodo.org/record/25640308"
 }

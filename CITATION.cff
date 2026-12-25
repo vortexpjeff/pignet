@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this release or its evaluation artifacts, please cite it using the DOI below."
+title: "PigNet Research 0.4.0 — Perch 2: active pig-vocalization review field probe"
+type: software
+authors:
+  - family-names: "Hart"
+    given-names: "Jeffrey"
+    orcid: "https://orcid.org/0009-0007-6114-8550"
+    affiliation: "The Vortex Project"
+version: "10.5281/zenodo.25640308"
+doi: "10.5281/zenodo.25640307"
+license: "CC-BY-NC-SA-4.0"
+repository-code: "https://github.com/vortexpjeff/pignet/releases/tag/pignet-research-0.4.0-perch2"
+url: "https://huggingface.co/TheVortexProject/pignet-research-0.4.0-perch2"
+abstract: "Provenance-locked binary pig_vocalization_present specialist head over frozen 1,536-dimensional Google Perch 2 embeddings. Public noncommercial research artifact; exact active review-routing field probe at threshold 0.80; not a calibrated probability model and not an ecological occurrence claim. This archive contains the public release payload only: model card, safe JSON/NPZ bundle, release summaries, dataset citation ledger, and checksum inventories. No source audio, private local manifests, coordinates, or local paths are included. GitHub source: https://github.com/vortexpjeff/pignet Hugging Face mirror: https://huggingface.co/TheVortexProject/pignet-research-0.4.0-perch2"
+keywords:
+  - "bioacoustics"
+  - "PigNet"
+  - "Perch 2"
+  - "pigs"
+  - "edge AI"
+  - "noncommercial research"
